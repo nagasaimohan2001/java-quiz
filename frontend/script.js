@@ -1,5 +1,5 @@
 // Replace this URL after deploying backend on Render
-const backendURL = "https://java-quiz-backend.onrender.com/api/quiz/questions";
+const backendURL = "https://https://java-quiz-g0vy.onrender.com;
 
 async function loadQuiz() {
   try {
